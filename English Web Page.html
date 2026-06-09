@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Keep Our School Clean - FEM</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Segoe UI',sans-serif;
+background:#F8FCFD;
+color:#2d3436;
+line-height:1.6;
+}
+
+/* NAVBAR */
+
+nav{
+position:fixed;
+top:0;
+width:100%;
+padding:18px 40px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:linear-gradient(90deg,#A8D8EA,#8FD3A8);
+z-index:1000;
+box-shadow:0 2px 10px rgba(0,0,0,.1);
+}
+
+nav h2{
+color:white;
+font-size:24px;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:25px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-weight:bold;
+}
+
+/* HERO */
+
+.hero{
+height:100vh;
+background-image:
+linear-gradient(
+rgba(0,0,0,.45),
+rgba(0,0,0,.45)
+),
+url("colegio.jpg");
+background-size:cover;
+background-position:center;
+background-repeat:no-repeat;
+
+display:flex;
+align-items:center;
+padding:80px;
+color:white;
+}
+
+.hero-content{
+max-width:700px;
+}
+
+.hero h1{
+font-size:80px;
+line-height:0.95;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:26px;
+margin-bottom:30px;
+}
+
+.btn{
+display:inline-block;
+padding:15px 30px;
+background:#8FD3A8;
+color:white;
+text-decoration:none;
+border-radius:12px;
+font-weight:bold;
+transition:.3s;
+}
+
+.btn:hover{
+background:#74c58f;
+}
+
+/* SECTIONS */
+
+.section{
+padding:90px 10%;
+}
+
+.section-title{
+text-align:center;
+font-size:42px;
+color:#4A8F73;
+margin-bottom:40px;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:20px;
+box-shadow:0 8px 20px rgba(0,0,0,.08);
+border-top:6px solid #A8D8EA;
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-6px);
+}
+
+.card h3{
+color:#4A8F73;
+margin-bottom:15px;
+}
+
+.info-box{
+background:#EAF6FB;
+padding:30px;
+border-radius:20px;
+border-left:8px solid #8FD3A8;
+box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+/* GALLERY */
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.gallery img{
+width:100%;
+height:250px;
+object-fit:cover;
+border-radius:20px;
+transition:.3s;
+}
+
+.gallery img:hover{
+transform:scale(1.03);
+}
+
+/* QUIZ */
+
+.quiz{
+background:white;
+max-width:700px;
+margin:auto;
+padding:30px;
+border-radius:20px;
+border:3px solid #A8D8EA;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.quiz button{
+margin-top:15px;
+padding:12px 20px;
+border:none;
+background:#8FD3A8;
+color:white;
+border-radius:10px;
+cursor:pointer;
+font-weight:bold;
+}
+
+.quiz button:hover{
+background:#74c58f;
+}
+
+#result{
+margin-top:15px;
+font-weight:bold;
+}
+
+/* FOOTER */
+
+footer{
+background:linear-gradient(90deg,#8FD3A8,#A8D8EA);
+padding:35px;
+text-align:center;
+color:#184D47;
+}
+
+@media(max-width:768px){
+
+.hero{
+text-align:center;
+justify-content:center;
+}
+
+.hero h1{
+font-size:55px;
+}
+
+.hero p{
+font-size:20px;
+}
+
+nav{
+flex-direction:column;
+gap:10px;
+}
+
+nav ul{
+flex-wrap:wrap;
+justify-content:center;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+
+<h2>FEM</h2>
+
+<ul>
+<li><a href="#problems">Problems</a></li>
+<li><a href="#purpose">Purpose</a></li>
+<li><a href="#facts">Facts</a></li>
+<li><a href="#gallery">Gallery</a></li>
+<li><a href="#quiz">Quiz</a></li>
+</ul>
+
+</nav>
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>KEEP OUR SCHOOL CLEAN</h1>
+
+<p>
+A clean school reflects respect,
+responsibility and care for the environment.
+</p>
+
+<a href="#problems" class="btn">
+Learn More
+</a>
+
+</div>
+
+</section>
+
+<section id="problems" class="section">
+
+<h2 class="section-title">
+Environmental Problems in Our School
+</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<h3>🚽 Throw It in the Toilet Bowl</h3>
+
+<p>
+In some areas of the bathroom we can find a lot of paper towels and toilet paper around the garbage cans, even being next to the toilet and the hand wash.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>🗑️ Throw It in the Correct Trash Can</h3>
+
+<p>
+The school has a lot of green zones that students don't take care of. When walking we can observe package bags, bottles, napkins and other waste, even though the garbage can is only a few meters away.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="purpose" class="section">
+
+<h2 class="section-title">
+Why Are We Presenting This?
+</h2>
+
+<div class="info-box">
+
+<p>
+The FEM community must be conscious of the damage that this generates in our environment.
+</p>
+
+<br>
+
+<p>
+It is not only the aesthetics of the school. The people that help us clean every day have more work because of our carelessness.
+</p>
+
+<br>
+
+<p>
+By taking responsibility for our waste and using the correct trash bins, we can contribute to a cleaner, healthier and more respectful school environment for everyone.
+</p>
+
+</div>
+
+</section>
+
+<section id="facts" class="section">
+
+<h2 class="section-title">
+Interesting Environmental Facts
+</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>♻ Plastic Bottles</h3>
+<p>A plastic bottle may take around 450 years to decompose.</p>
+</div>
+
+<div class="card">
+<h3>📄 Paper Recycling</h3>
+<p>Recycling paper helps save trees and natural resources.</p>
+</div>
+
+<div class="card">
+<h3>🌎 Clean Environment</h3>
+<p>Keeping public spaces clean helps protect wildlife and improve community health.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="gallery" class="section">
+
+<h2 class="section-title">
+School Environment Gallery
+</h2>
+
+<div class="gallery">
+
+<img src="colegio.jpg" alt="School">
+
+<img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?w=800" alt="Recycling">
+
+<img src="https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?w=800" alt="Bins">
+
+<img src="https://images.unsplash.com/photo-1528323273322-d81458248d40?w=800" alt="Environment">
+
+</div>
+
+</section>
+
+<section id="quiz" class="section">
+
+<h2 class="section-title">
+Environmental Quiz
+</h2>
+
+<div class="quiz">
+
+<p>
+<b>How long can a plastic bottle take to decompose?</b>
+</p>
+
+<br>
+
+<input type="radio" name="q"> 10 years<br>
+<input type="radio" name="q"> 100 years<br>
+<input type="radio" id="correct" name="q"> 450 years
+
+<br>
+
+<button onclick="checkAnswer()">
+Check Answer
+</button>
+
+<p id="result"></p>
+
+</div>
+
+</section>
+
+<footer>
+
+<h3>Fundación Educativa de Montelíbano (FEM)</h3>
+
+<p>
+Working together for a cleaner and greener future.
+</p>
+
+</footer>
+
+<script>
+
+function checkAnswer(){
+
+if(document.getElementById("correct").checked){
+
+document.getElementById("result").innerHTML =
+"✅ Correct! A plastic bottle may take about 450 years to decompose.";
+
+}else{
+
+document.getElementById("result").innerHTML =
+"❌ Try again.";
+
+}
+
+}
+
+</script>
+
+</body>
+</html>
